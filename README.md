@@ -1,4 +1,4 @@
-<img src="cofa_long.jpeg" alt="Office of Financial Analysis" style="width: 200px; height: auto;">
+<img src="cofa_long.jpeg" alt="Office of Financial Analysis" style="width: 150px; height: auto;">
 
 
 Internal repositories for etl pipelines, forecasting, and data analysis.
