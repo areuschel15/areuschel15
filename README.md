@@ -1,13 +1,8 @@
 ![](cofa_long.jpeg)
 
-### Repositories
 
-| Repo Name | Description |
-|---------|--------------|
-| [dashboard-etl](https://github.com/Adrian-COFA/dashboard-etl) | ETL Workflows for COFA dashboards |
-| [data-analysis](https://github.com/Adrian-COFA/data-analysis) | Documentation and code files for data analysis |
-| [forecast-methods](https://github.com/Adrian-COFA/forecast-methods) | Forecasting Projects - Code and Documentation |
-| [DevOps-Start](https://github.com/Adrian-COFA/DevOps-Start) | Intro to GitHub project management |
+Repositories for etl, forecasting, and data analysis.
+
 
 
 <!--
